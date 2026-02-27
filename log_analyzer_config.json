@@ -1,0 +1,22 @@
+{
+    "patterns": {
+        "malware": "\\b(malware|virus|trojan|ransomware)\\b",
+        "file_tampering": "\\b(file tampering|unauthorized file modification)\\b",
+        "unauthorized_access": "\\b(unauthorized access|login failure|invalid login|access denied)\\b",
+        "security_breach": "\\b(security breach|data breach|intrusion detected|unauthorized entry)\\b",
+        "advanced_malware": "\\b(zero-day|advanced persistent threat|rootkit)\\b",
+        "phishing": "\\b(phishing|spear phishing|fraudulent email)\\b",
+        "data_leakage": "\\b(data leakage|data exfiltration|information leak)\\b",
+        "Ramij": "hello"
+    },
+    "remedies": {
+        "malware": "Run antivirus scan, isolate affected systems, update antivirus.",
+        "file_tampering": "Restore from backup, tighten permissions, monitor file integrity.",
+        "unauthorized_access": "Reset passwords, enable MFA, check access logs.",
+        "security_breach": "Isolate systems, investigate breach, notify stakeholders.",
+        "advanced_malware": "Run deep scan, update defenses, patch vulnerabilities.",
+        "phishing": "Educate users, block malicious domains, report incident.",
+        "data_leakage": "Find source, enable DLP tools, tighten data policies.",
+        "Ramij": "Custom pattern remedy not provided."
+    }
+}

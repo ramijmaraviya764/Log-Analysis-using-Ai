@@ -1,0 +1,27 @@
+[2025-12-25 10:01:01] INFO  Server started on port 80
+[2025-12-25 10:01:05] INFO  User accessed /index.php from IP 192.168.1.10
+[2025-12-25 10:02:00] WARN  High request rate detected from IP 45.33.12.99
+[2025-12-25 10:02:00] WARN  GET /login.php 45.33.12.99
+[2025-12-25 10:02:01] WARN  GET /login.php 45.33.12.99
+[2025-12-25 10:02:01] WARN  GET /login.php 45.33.12.99
+[2025-12-25 10:02:02] WARN  GET /login.php 45.33.12.99
+[2025-12-25 10:02:02] WARN  GET /login.php 45.33.12.99
+[2025-12-25 10:02:03] WARN  GET /login.php 45.33.12.99
+[2025-12-25 10:02:03] WARN  GET /login.php 45.33.12.99
+[2025-12-25 10:02:04] WARN  GET /login.php 45.33.12.99
+[2025-12-25 10:02:05] ALERT Possible DDoS attack detected from IP 45.33.12.99
+[2025-12-25 10:03:10] INFO  User accessed /login.php from IP 103.21.44.5
+[2025-12-25 10:03:15] ERROR SQL syntax error near '' OR '1'='1''
+[2025-12-25 10:03:15] WARN  Suspicious payload detected: username=admin' OR '1'='1
+[2025-12-25 10:03:16] WARN  Suspicious payload detected: password=' OR '1'='1
+[2025-12-25 10:03:17] ERROR Unauthorized database access attempt
+[2025-12-25 10:03:17] ALERT SQL Injection attack detected from IP 103.21.44.5
+[2025-12-25 10:04:00] INFO  API request received /api/upload from IP 89.160.20.112
+[2025-12-25 10:04:05] WARN  XML payload received
+[2025-12-25 10:04:05] WARN  <!DOCTYPE foo [ <!ENTITY xxe SYSTEM "file:///etc/passwd"> ]>
+[2025-12-25 10:04:05] WARN  <user>&xxe;</user>
+[2025-12-25 10:04:06] ERROR External entity resolution detected
+[2025-12-25 10:04:06] ALERT XML External Entity (XXE) attack detected from IP 89.160.20.112
+[2025-12-25 10:05:00] INFO  Normal traffic resumed
+[2025-12-25 10:05:10] INFO  User logged out successfully
+[2025-12-25 10:05:20] INFO  Server running stable

@@ -1,0 +1,47 @@
+================================================================================
+SECURITY LOG ANALYSIS REPORT
+================================================================================
+
+Analysis Date: 2026-01-31 22:31:57
+Log File: /Users/ramijmaraviya/Desktop/Log_analyzer-main/Sample logs/fack.log
+Total Lines: 27
+Attacks Detected: 3
+
+⚠ ATTACKS DETECTED
+
+
+Attack #1
+  Type: Ddos
+  IP: 45.33.12.99
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:31:54
+  End: 2026-01-31 22:31:54
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Enable DDoS mitigation service, implement traffic filtering and rate limiting, contact ISP for upstream filtering
+--------------------------------------------------------------------------------
+
+Attack #2
+  Type: Sql Injection
+  IP: 103.21.44.5
+  Severity: High
+  Count: 1
+  Start: 2026-01-31 22:31:55
+  End: 2026-01-31 22:31:55
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Use parameterized queries/prepared statements, implement input validation and sanitization, apply Web Application Firewall (WAF)
+--------------------------------------------------------------------------------
+
+Attack #3
+  Type: Rapid Fire Attack
+  IP: 45.33.12.99
+  Severity: High
+  Count: 10
+  Start: 2026-01-31 22:31:54
+  End: 2026-01-31 22:31:54
+  Duration: 0.45 seconds
+  Targeted Users: Multiple
+  No remedy available
+--------------------------------------------------------------------------------

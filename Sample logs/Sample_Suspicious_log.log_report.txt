@@ -1,0 +1,527 @@
+================================================================================
+SECURITY LOG ANALYSIS REPORT
+================================================================================
+
+Analysis Date: 2026-01-31 22:11:29
+Log File: /Users/ramijmaraviya/Desktop/Log_analyzer-main/Sample logs/Sample_Suspicious_log.log
+Total Lines: 323
+Attacks Detected: 43
+
+⚠ ATTACKS DETECTED
+
+
+Attack #1
+  Type: Unauthorized Access
+  IP: 192.168.1.100
+  Severity: Medium
+  Count: 2
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.42 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #2
+  Type: Unauthorized Access
+  IP: 192.168.1.101
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #3
+  Type: Data Exfiltration
+  IP: 192.168.1.101
+  Severity: Critical
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Block data transfer, investigate compromised accounts, implement Data Loss Prevention (DLP), monitor outbound traffic
+--------------------------------------------------------------------------------
+
+Attack #4
+  Type: Unauthorized Access
+  IP: 192.168.1.102
+  Severity: Medium
+  Count: 2
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.44 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #5
+  Type: Unauthorized Access
+  IP: 192.168.1.103
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #6
+  Type: Data Exfiltration
+  IP: 192.168.1.103
+  Severity: Critical
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Block data transfer, investigate compromised accounts, implement Data Loss Prevention (DLP), monitor outbound traffic
+--------------------------------------------------------------------------------
+
+Attack #7
+  Type: Unauthorized Access
+  IP: 192.168.1.104
+  Severity: Medium
+  Count: 2
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.45 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #8
+  Type: Unauthorized Access
+  IP: 192.168.1.105
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #9
+  Type: Data Exfiltration
+  IP: 192.168.1.105
+  Severity: Critical
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Block data transfer, investigate compromised accounts, implement Data Loss Prevention (DLP), monitor outbound traffic
+--------------------------------------------------------------------------------
+
+Attack #10
+  Type: Unauthorized Access
+  IP: 192.168.1.106
+  Severity: Medium
+  Count: 2
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.47 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #11
+  Type: Unauthorized Access
+  IP: 192.168.1.107
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #12
+  Type: Data Exfiltration
+  IP: 192.168.1.107
+  Severity: Critical
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Block data transfer, investigate compromised accounts, implement Data Loss Prevention (DLP), monitor outbound traffic
+--------------------------------------------------------------------------------
+
+Attack #13
+  Type: Unauthorized Access
+  IP: 192.168.1.108
+  Severity: Medium
+  Count: 2
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.49 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #14
+  Type: Unauthorized Access
+  IP: 192.168.1.109
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #15
+  Type: Data Exfiltration
+  IP: 192.168.1.109
+  Severity: Critical
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Block data transfer, investigate compromised accounts, implement Data Loss Prevention (DLP), monitor outbound traffic
+--------------------------------------------------------------------------------
+
+Attack #16
+  Type: Unauthorized Access
+  IP: 192.168.1.110
+  Severity: Medium
+  Count: 2
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.51 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #17
+  Type: Unauthorized Access
+  IP: 192.168.1.111
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #18
+  Type: Data Exfiltration
+  IP: 192.168.1.111
+  Severity: Critical
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Block data transfer, investigate compromised accounts, implement Data Loss Prevention (DLP), monitor outbound traffic
+--------------------------------------------------------------------------------
+
+Attack #19
+  Type: Unauthorized Access
+  IP: 192.168.1.112
+  Severity: Medium
+  Count: 2
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.53 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #20
+  Type: Unauthorized Access
+  IP: 192.168.1.113
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #21
+  Type: Data Exfiltration
+  IP: 192.168.1.113
+  Severity: Critical
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Block data transfer, investigate compromised accounts, implement Data Loss Prevention (DLP), monitor outbound traffic
+--------------------------------------------------------------------------------
+
+Attack #22
+  Type: Unauthorized Access
+  IP: 192.168.1.114
+  Severity: Medium
+  Count: 2
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.55 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #23
+  Type: Unauthorized Access
+  IP: 192.168.1.115
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #24
+  Type: Data Exfiltration
+  IP: 192.168.1.115
+  Severity: Critical
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Block data transfer, investigate compromised accounts, implement Data Loss Prevention (DLP), monitor outbound traffic
+--------------------------------------------------------------------------------
+
+Attack #25
+  Type: Unauthorized Access
+  IP: 192.168.1.116
+  Severity: Medium
+  Count: 2
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.57 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #26
+  Type: Unauthorized Access
+  IP: 192.168.1.117
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #27
+  Type: Data Exfiltration
+  IP: 192.168.1.117
+  Severity: Critical
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Block data transfer, investigate compromised accounts, implement Data Loss Prevention (DLP), monitor outbound traffic
+--------------------------------------------------------------------------------
+
+Attack #28
+  Type: Unauthorized Access
+  IP: 192.168.1.118
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #29
+  Type: Unauthorized Access
+  IP: 192.168.1.119
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #30
+  Type: Unauthorized Access
+  IP: 192.168.1.120
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #31
+  Type: Unauthorized Access
+  IP: 192.168.1.121
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #32
+  Type: Unauthorized Access
+  IP: 192.168.1.122
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #33
+  Type: Unauthorized Access
+  IP: 192.168.1.123
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #34
+  Type: Unauthorized Access
+  IP: 192.168.1.124
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #35
+  Type: Unauthorized Access
+  IP: 192.168.1.125
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #36
+  Type: Unauthorized Access
+  IP: 192.168.1.126
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #37
+  Type: Unauthorized Access
+  IP: 192.168.1.127
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #38
+  Type: Unauthorized Access
+  IP: 192.168.1.128
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #39
+  Type: Unauthorized Access
+  IP: 192.168.1.129
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #40
+  Type: Unauthorized Access
+  IP: 192.168.1.130
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #41
+  Type: Unauthorized Access
+  IP: 192.168.1.131
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #42
+  Type: Unauthorized Access
+  IP: 192.168.1.132
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
+
+Attack #43
+  Type: Unauthorized Access
+  IP: 192.168.1.133
+  Severity: Medium
+  Count: 1
+  Start: 2026-01-31 22:11:29
+  End: 2026-01-31 22:11:29
+  Duration: 0.00 seconds
+  Targeted Users: System-wide
+  Remedy: Force password reset for affected accounts, enable Multi-Factor Authentication (MFA), review and revoke suspicious sessions
+--------------------------------------------------------------------------------
